@@ -12,7 +12,7 @@ Linux x86-64-v3 with AVX2. Runs offline after a download of about 2.3 GB, with n
 
 ## Try it
 
-Give your agent one prompt: read https://proven-framework.netlify.app/start.md and follow it. It checks the machine, installs the signed preview SDK, then creates and runs the Hello app with the Proven skills.
+Give your agent one prompt: read https://provenapi.org/start.md and follow it. It checks the machine, installs the signed preview SDK, then creates and runs the Hello app with the Proven skills.
 
 No release has passed acceptance yet. The preview SDK is for evaluation only.
 
@@ -21,6 +21,6 @@ No release has passed acceptance yet. The preview SDK is for evaluation only.
 - [Framework repository](https://github.com/hculap/Proven/tree/feat/proven-native)
 - [Community task board](https://github.com/users/hculap/projects/20): take a task or pitch an idea
 - [How to contribute](https://github.com/hculap/Proven/blob/feat/proven-native/CONTRIBUTING.md)
-- [Website](https://proven-framework.netlify.app)
+- [Website](https://provenapi.org)
 
 Open source under the [MIT License](https://github.com/hculap/Proven/blob/feat/proven-native/LICENSE).
