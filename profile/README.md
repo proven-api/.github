@@ -4,6 +4,8 @@
 
 ## Should the last vote count?
 
+[Find the missing test in your browser](https://provenapi.org/vote/) before you read the answer. You can try it without installing Proven.
+
 In the [voting API](https://github.com/proven-api/Proven/tree/main/interop/voting), an option accepts up to [100 votes](https://github.com/proven-api/Proven/blob/main/examples/voting-r7/specs/Contract.antt#L43-L63). We made a handler reject the last legal vote. The compiler showed exactly where the handler disagreed with its contract.
 
 [See the change and the counterexample](https://github.com/proven-api/Proven/pull/22) · [Read the handler](https://github.com/proven-api/Proven/blob/main/interop/voting/src/main.rt#L155-L174) · [Rebuild it with plain Bazel](https://docs.provenapi.org/guides/own-compiler#prove)
