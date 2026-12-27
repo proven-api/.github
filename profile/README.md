@@ -12,6 +12,8 @@ In the [voting API](https://github.com/proven-api/Proven/tree/main/interop/votin
 
 The proof covers the typed decision and state change. Separate tests check HTTP and JSON.
 
+A Rattle Foundation maintainer [built the original voting program twice with Rattle preview 4](https://github.com/rattle-foundation/rattle/issues/532#issuecomment-8126812962). Both builds produced identical bytes. The [partner list](https://github.com/rattle-foundation/rattle/blob/main/docs/partners.md) includes the voting example and the runtime.
+
 ## Try it or help build it
 
 - **Have a compatible Linux or Windows machine?** [Check your platform](https://docs.provenapi.org/start/platforms), then [try the SDK](https://docs.provenapi.org/start/quickstart). Tell us [where you got stuck](https://github.com/proven-api/Proven/issues/5).
